@@ -1,0 +1,44 @@
+{
+  "user": [],
+  "food": [],
+  "product": [
+    {
+      "title": "iPhone 15 Pro",
+      "price": "139999",
+      "img": "https://rukminim2.flixcart.com/image/312/312/xif0q/mobile/x/m/u/-original-imagtc4hv5qhegyb.jpeg?q=70",
+      "id": 1
+    },
+    {
+      "id": 2,
+      "title": "Samsung 55 4K Smart TV",
+      "brand": "Samsung",
+      "price": 54999,
+      "category": "tv",
+      "img": "https://rukminim2.flixcart.com/image/312/312/xif0q/television/u/v/o/-original-imah2v2gamua43wz.jpeg?q=70"
+    },
+    {
+      "id": 3,
+      "title": "Nike Air Max",
+      "brand": "Nike",
+      "price": 7999,
+      "category": "men",
+      "img": "https://rukminim2.flixcart.com/image/612/612/xif0q/shoe/2/o/e/4-cw4554-100-4-nike-white-mtlc-platinum-pure-platinum-original-imahg5zkr48sx68v.jpeg?q=70"
+    },
+    {
+      "id": 4,
+      "title": "Adidas Ultraboost",
+      "brand": "Adidas",
+      "price": 9999,
+      "category": "women",
+      "img": "https://rukminim2.flixcart.com/image/612/612/xif0q/shoe/y/w/j/-original-imahg3u5usp7qjsc.jpeg?q=70"
+    },
+    {
+      "id": 5,
+      "title": "Aashirvaad Atta 5kg",
+      "brand": "Aashirvaad",
+      "price": 299,
+      "category": "food",
+      "img": "https://rukminim2.flixcart.com/image/612/612/xif0q/flour/y/p/i/1-sugar-control-atta-8-in-1-multigrain-flour-sharbati-wheat-ragi-original-imahgtc66gvqzg9t.jpeg?q=70"
+    }
+  ]
+}
